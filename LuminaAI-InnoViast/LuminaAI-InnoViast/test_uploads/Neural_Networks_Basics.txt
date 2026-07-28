@@ -1,0 +1,20 @@
+Neural Networks Basics
+
+A neural network is a machine learning model loosely inspired by the structure of the human brain. It consists of layers of interconnected nodes, called neurons, that process information and learn patterns from data.
+
+A typical neural network has three types of layers:
+
+1. Input Layer: Receives the raw data, such as pixel values of an image or numerical features of a dataset. Each node in this layer represents one feature of the input.
+
+2. Hidden Layers: One or more layers between the input and output where the actual computation happens. Each neuron in a hidden layer takes inputs from the previous layer, multiplies them by learned weights, adds a bias term, and passes the result through an activation function (such as ReLU or sigmoid) to introduce non-linearity. Networks with many hidden layers are called "deep" neural networks, which is where the term deep learning comes from.
+
+3. Output Layer: Produces the final prediction, such as a class label (cat vs. dog) or a numerical value (predicted house price).
+
+Training a neural network involves a process called backpropagation, where the network makes a prediction, compares it to the correct answer using a loss function, and then adjusts the weights throughout the network to reduce that error. This process is repeated over many examples and many passes through the training data (called epochs) until the network's predictions improve.
+
+Common types of neural networks include:
+- Convolutional Neural Networks (CNNs), which are especially effective for image data because they detect spatial patterns like edges and shapes.
+- Recurrent Neural Networks (RNNs) and their variants like LSTMs, which are designed for sequential data such as text or time series.
+- Transformers, which use a mechanism called attention to process sequences and are the architecture behind most modern large language models.
+
+Neural networks require large amounts of data and computational power (often GPUs) to train effectively, but once trained, they can generalize to make predictions on new, unseen data.

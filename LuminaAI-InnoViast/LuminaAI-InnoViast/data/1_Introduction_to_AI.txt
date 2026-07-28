@@ -1,0 +1,15 @@
+Introduction to Artificial Intelligence
+
+Artificial Intelligence (AI) is the branch of computer science focused on building systems that can perform tasks which normally require human intelligence. These tasks include understanding language, recognizing images, making decisions, and learning from experience.
+
+There are three broad categories of AI commonly discussed today:
+
+1. Narrow AI (Weak AI): Systems designed to perform a single task or a narrow set of tasks very well, such as voice assistants, recommendation engines, or spam filters. Almost all AI in use today falls into this category.
+
+2. General AI (Strong AI): A hypothetical system with the ability to understand, learn, and apply intelligence across a wide range of tasks at a human level. General AI does not currently exist.
+
+3. Super AI: A theoretical form of AI that would surpass human intelligence across every domain. This remains speculative and is not part of any current deployed system.
+
+Modern AI systems are largely powered by machine learning, a subfield where algorithms improve their performance on a task by learning patterns from data rather than following manually written rules. Deep learning, a further subfield of machine learning, uses layered neural networks to model complex patterns in data such as images, audio, and text.
+
+Common real-world applications of AI include search engines, fraud detection, medical image analysis, autonomous vehicles, chatbots, and content recommendation systems. AI adoption has accelerated significantly with the rise of large language models, which are trained on massive text datasets and can generate human-like text, answer questions, summarize documents, and assist with coding.

@@ -1,0 +1,21 @@
+Prompt Engineering Guide
+
+Prompt engineering is the practice of designing and refining the instructions given to a language model in order to reliably get useful, accurate, and well-formatted outputs. Because language models respond to natural language instructions, small changes in wording, structure, or examples can significantly change the quality of the output.
+
+Key techniques in prompt engineering include:
+
+1. Being clear and specific: Vague prompts produce vague answers. Stating the desired format, length, tone, and audience up front leads to more useful responses.
+
+2. Providing examples (few-shot prompting): Showing the model one or more examples of the input-output pattern you want helps it understand the task better than instructions alone.
+
+3. Chain-of-thought prompting: Asking the model to reason step by step before giving a final answer often improves accuracy on tasks that involve logic, math, or multi-step reasoning.
+
+4. Role or persona framing: Telling the model to act as a specific type of expert (for example, "act as a senior software engineer") can shape the style and depth of its responses.
+
+5. Structured output requests: Asking for output in a specific format, such as JSON, a table, or numbered steps, makes the response easier to parse and use in downstream applications.
+
+6. Using system prompts and constraints: In many AI applications, a system-level prompt sets ground rules for the entire conversation, such as "only answer using the provided context" or "respond only in JSON," which is especially important in RAG systems to keep answers grounded in retrieved documents.
+
+7. Iterative refinement: Prompt engineering is rarely a one-shot process. Testing prompts against a variety of inputs, observing failure cases, and adjusting instructions accordingly is standard practice.
+
+Good prompt engineering is a key skill for building reliable AI applications, since even a well-trained model can produce poor results if the surrounding instructions and context are poorly designed.

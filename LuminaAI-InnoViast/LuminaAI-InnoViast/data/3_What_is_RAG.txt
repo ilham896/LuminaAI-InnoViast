@@ -1,0 +1,21 @@
+What is Retrieval-Augmented Generation (RAG)?
+
+Retrieval-Augmented Generation, or RAG, is an architecture that combines a language model with an external knowledge source, allowing the model to generate answers that are grounded in specific documents rather than relying solely on what it memorized during training.
+
+A standard RAG pipeline works in the following steps:
+
+1. Document Ingestion: Source documents (PDFs, text files, web pages, etc.) are loaded into the system.
+
+2. Chunking: Long documents are split into smaller, overlapping segments called chunks. Chunking is necessary because embedding models and language models have limited context windows, and smaller chunks make retrieval more precise.
+
+3. Embedding: Each chunk is converted into a numerical vector representation, called an embedding, using an embedding model. These vectors capture the semantic meaning of the text so that similar concepts end up close together in vector space.
+
+4. Storage: The embeddings are stored in a vector database or vector index (examples include Chroma, Pinecone, FAISS, and Supabase's vector extension), which allows for fast similarity search.
+
+5. Retrieval: When a user asks a question, the question itself is embedded, and the system searches the vector store for the chunks whose embeddings are most similar to the question's embedding. This is typically done using cosine similarity or another distance metric.
+
+6. Augmented Generation: The retrieved chunks are inserted into the language model's prompt as context, along with the original question. The model is instructed to answer using only the provided context, which reduces hallucination and allows the response to be grounded in real source material.
+
+7. Source Attribution: A well-designed RAG system displays which documents and chunks were used to generate the answer, giving users transparency and a way to verify the response.
+
+RAG is especially useful for building chatbots that need to answer questions about private or specialized knowledge bases, such as internal company documents, product manuals, or academic papers, without needing to retrain the underlying language model.

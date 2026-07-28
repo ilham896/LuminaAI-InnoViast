@@ -1,0 +1,17 @@
+Skills Needed for an AI Internship or Career
+
+Breaking into an AI-focused internship or career typically requires a mix of technical and non-technical skills. The most important areas are:
+
+1. Programming fundamentals: Strong proficiency in Python is the most common requirement, since most AI and machine learning libraries (PyTorch, TensorFlow, scikit-learn, LangChain, etc.) are Python-based. Familiarity with data structures, version control (Git), and writing clean, readable code is expected.
+
+2. Math and statistics foundations: A working understanding of linear algebra, probability, and statistics helps in understanding how machine learning models work internally, even if you are mostly using pre-built libraries.
+
+3. Machine learning and AI concepts: Understanding the difference between supervised, unsupervised, and reinforcement learning, as well as concepts like overfitting, embeddings, and evaluation metrics, is important for reasoning about model behavior.
+
+4. Practical tool experience: Hands-on experience with tools such as Jupyter notebooks, cloud platforms, vector databases, and API integration (for example, calling a large language model API) is highly valued, since internships are often evaluated on shipped, working projects rather than theory alone.
+
+5. Prompt engineering and LLM application development: With the rise of large language models, being able to design effective prompts, build RAG pipelines, and integrate LLM APIs into applications has become a increasingly sought-after skill, especially for AI product and solutions engineering roles.
+
+6. Communication and documentation: Being able to clearly explain technical decisions, write good documentation (READMEs, architecture notes), and present a project to a non-technical audience is often weighted heavily in internship evaluations, since it demonstrates real-world readiness beyond just writing code.
+
+7. Project-based portfolio: Employers and mentors typically value a small number of complete, well-documented, deployed projects over a large number of unfinished ones. Being able to explain the "why" behind design decisions, not just the "what," is a strong signal of genuine understanding.
